@@ -10,9 +10,9 @@ import "@fontsource/jetbrains-mono/500.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "CVA Technologies — Your Problem. Our Solution.",
+  title: "CVA Technologies — Your IT Problem. Our Solution.",
   description:
-    "CVA Technologies builds, automates, connects, secures and manages practical technology for growing businesses — without the enterprise price tag.",
+    "CVA Technologies provides practical IT solutions for SMEs and growing businesses — from software development and automation to cloud, infrastructure, cybersecurity, managed IT and IoT.",
 };
 
 export default function RootLayout({

@@ -1,4 +1,14 @@
-import SectionLabel from "./SectionLabel";
+"use client";
+
+import { Briefcase, GraduationCap, FolderKanban, PiggyBank } from "lucide-react";
+import { openContactModal } from "./ContactModal";
+
+const highlights = [
+  { icon: Briefcase, label: "Real-world Projects" },
+  { icon: GraduationCap, label: "Mentorship & Guidance" },
+  { icon: FolderKanban, label: "Build Portfolio & Skills" },
+  { icon: PiggyBank, label: "Earn While You Learn" },
+];
 
 const columns = [
   {
@@ -34,26 +44,50 @@ export default function TalentNetwork() {
   return (
     <section
       id="talent-network"
-      className="border-t border-border bg-panel/40 px-6 py-24"
+      className="bg-panel/40"
     >
-      <div className="mx-auto max-w-7xl">
-        <div className="grid gap-10 lg:grid-cols-[1fr_320px] lg:items-start">
-          <div>
-            <SectionLabel tag="ECOSYSTEM">Talent is everywhere</SectionLabel>
-            <h2 className="max-w-2xl font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-              The CVA Talent Network
-            </h2>
-            <p className="mt-4 max-w-2xl text-ink-muted">
-              CVA connects businesses with talented students, graduates and
-              technology specialists from universities and technology
-              communities — supervised by CVA&apos;s own architecture, project
-              management and quality control.
-            </p>
+      <div className="mx-auto grid max-w-7xl gap-10 px-6 py-24 lg:grid-cols-2 lg:items-center">
+        <div>
+          <span className="font-mono text-[11px] tracking-widest text-lime">
+            THE CVA TALENT NETWORK
+          </span>
+          <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+            Talent is everywhere.
+            <br />
+            <span className="text-lime">Opportunity isn&apos;t.</span>
+          </h2>
+          <p className="mt-4 max-w-lg text-ink-muted">
+            Talented students, graduates and specialists, paired with senior
+            engineers who own the architecture and sign off on every
+            delivery. They get real-world experience. You get fresh talent
+            and competitive solutions. Everyone wins.
+          </p>
+
+          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
+            {highlights.map((h) => (
+              <span
+                key={h.label}
+                className="flex items-center gap-2 text-xs text-ink-muted"
+              >
+                <h.icon size={15} className="text-lime" />
+                {h.label}
+              </span>
+            ))}
           </div>
-          <NetworkGraphic />
+
+          <button
+            onClick={() => openContactModal("Something else")}
+            className="mt-8 inline-flex items-center gap-2 rounded-full bg-lime px-6 py-3 text-sm font-medium text-void transition-transform hover:scale-[1.03]"
+          >
+            Join the Network →
+          </button>
         </div>
 
-        <div className="mt-12 grid gap-4 md:grid-cols-3">
+        <NetworkGraphic />
+      </div>
+
+      <div className="mx-auto max-w-7xl px-6 pb-24">
+        <div className="grid gap-4 md:grid-cols-3">
           {columns.map((col) => (
             <div
               key={col.title}
@@ -89,8 +123,8 @@ function NetworkGraphic() {
   ];
 
   return (
-    <div className="hidden rounded-xl border border-border bg-panel p-4 lg:block">
-      <svg viewBox="0 0 300 230" className="h-auto w-full">
+    <div className="rounded-xl border border-border bg-panel p-6">
+      <svg viewBox="0 0 300 230" className="h-auto w-full max-w-md mx-auto">
         {edges.map(([a, b], i) => (
           <line
             key={i}

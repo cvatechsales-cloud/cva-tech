@@ -1,7 +1,6 @@
 import SiteChrome from "@/components/SiteChrome";
 import SectionLabel from "@/components/SectionLabel";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import ContactCTAButton from "@/components/ContactCTAButton";
 
 export const metadata = {
   title: "About — CVA Technologies",
@@ -72,13 +71,10 @@ export default function AboutPage() {
           <p className="text-ink-muted">
             Got a technology problem you&apos;re not sure how to describe?
           </p>
-          <Link
-            href="/#contact"
-            className="group mt-5 inline-flex items-center gap-2 rounded-full bg-lime px-6 py-3 text-sm font-medium text-void transition-transform hover:scale-[1.03]"
-          >
-            Start a Conversation
-            <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />
-          </Link>
+          <ContactCTAButton
+            label="Start a Conversation"
+            className="mt-5 group inline-flex items-center gap-2 rounded-full bg-lime px-6 py-3 text-sm font-medium text-void transition-transform hover:scale-[1.03]"
+          />
         </div>
       </section>
     </SiteChrome>

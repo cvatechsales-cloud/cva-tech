@@ -31,12 +31,14 @@ const items = [
 
 export default function WhyDifferent() {
   return (
-    <section id="about" className="border-t border-border px-6 py-24">
+    <section id="about" className="px-6 py-24">
       <div className="mx-auto max-w-7xl">
-        <SectionLabel tag="WHY CVA">Enterprise thinking, SME pricing</SectionLabel>
-        <h2 className="max-w-2xl font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-          IT Solutions. Built Differently.
-        </h2>
+        <div className="text-center">
+          <SectionLabel tag="WHY CVA" center>Enterprise thinking, SME pricing</SectionLabel>
+          <h2 className="mx-auto max-w-2xl font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+            IT Solutions. Built Differently.
+          </h2>
+        </div>
 
         <div className="mt-12 grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-5">
           {items.map((item) => (

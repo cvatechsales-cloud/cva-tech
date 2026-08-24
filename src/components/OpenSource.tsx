@@ -1,11 +1,14 @@
+"use client";
+
 import SectionLabel from "./SectionLabel";
 import { ArrowRight } from "lucide-react";
+import { openContactModal } from "./ContactModal";
 
 const approaches = ["OPEN SOURCE", "COMMERCIAL", "CLOUD", "CUSTOM"];
 
 export default function OpenSource() {
   return (
-    <section id="open-source" className="border-t border-border px-6 py-24">
+    <section id="open-source" className="px-6 py-24">
       <div className="mx-auto max-w-7xl">
         <SectionLabel tag="APPROACH">No licence-fee bias</SectionLabel>
         <h2 className="max-w-xl font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
@@ -31,8 +34,8 @@ export default function OpenSource() {
           ))}
         </div>
 
-        <a
-          href="#contact"
+        <button
+          onClick={() => openContactModal()}
           className="group mt-8 inline-flex items-center gap-1.5 text-sm font-medium text-lime"
         >
           Explore our open source approach
@@ -40,7 +43,7 @@ export default function OpenSource() {
             size={14}
             className="transition-transform group-hover:translate-x-0.5"
           />
-        </a>
+        </button>
       </div>
     </section>
   );

@@ -1,9 +1,10 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { ArrowRight, ArrowLeft, Check } from "lucide-react";
+import { ArrowLeft, Check } from "lucide-react";
 import SiteChrome from "@/components/SiteChrome";
 import SectionLabel from "@/components/SectionLabel";
-import { solutions } from "@/lib/data";
+import ContactCTAButton from "@/components/ContactCTAButton";
+import { solutions } from "@/lib/solutions";
 
 export function generateStaticParams() {
   return solutions.map((s) => ({ slug: s.key }));
@@ -52,16 +53,10 @@ export default async function SolutionPage({
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-muted">
             {solution.intro}
           </p>
-          <Link
-            href="/#contact"
-            className="group mt-8 inline-flex items-center gap-2 rounded-full bg-lime px-6 py-3 text-sm font-medium text-void transition-transform hover:scale-[1.03]"
-          >
-            Tell Us What You Need
-            <ArrowRight
-              size={16}
-              className="transition-transform group-hover:translate-x-0.5"
-            />
-          </Link>
+          <ContactCTAButton
+            label="Tell Us What You Need"
+            className="mt-8 group inline-flex items-center gap-2 rounded-full bg-lime px-6 py-3 text-sm font-medium text-void transition-transform hover:scale-[1.03]"
+          />
         </div>
       </section>
 

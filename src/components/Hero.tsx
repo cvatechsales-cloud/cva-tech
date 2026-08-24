@@ -1,16 +1,24 @@
 "use client";
 
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Code2, Users, DollarSign, ShieldCheck } from "lucide-react";
 import TerminalPanel from "./TerminalPanel";
+import { openContactModal } from "./ContactModal";
 
 const stages = ["BUILD", "AUTOMATE", "CONNECT", "SECURE", "MANAGE"];
+
+const capabilities = [
+  { icon: Code2, label: "Open Source First Approach" },
+  { icon: Users, label: "Flexible Talent Network" },
+  { icon: DollarSign, label: "Cost-Effective Solutions" },
+  { icon: ShieldCheck, label: "Quality & Security Focused" },
+];
 
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-grid">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_0%,rgba(198,255,61,0.08),transparent)]" />
 
-      <div className="relative mx-auto grid max-w-7xl gap-12 px-6 pb-20 pt-16 md:pt-24 lg:grid-cols-[1.1fr_0.9fr] lg:gap-8">
+      <div className="relative mx-auto grid max-w-7xl gap-12 px-6 pb-20 pt-16 md:pt-24 lg:grid-cols-[0.85fr_1.15fr] lg:gap-8">
         <div>
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-border-strong bg-panel px-3 py-1 font-mono text-xs text-ink-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-lime" />
@@ -52,8 +60,8 @@ export default function Hero() {
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-4">
-            <a
-              href="#contact"
+            <button
+              onClick={() => openContactModal()}
               className="group inline-flex items-center gap-2 rounded-full bg-lime px-6 py-3 text-sm font-medium text-void transition-transform hover:scale-[1.03]"
             >
               Tell Us What You Need
@@ -61,7 +69,7 @@ export default function Hero() {
                 size={16}
                 className="transition-transform group-hover:translate-x-0.5"
               />
-            </a>
+            </button>
             <a
               href="#solutions"
               className="inline-flex items-center gap-2 rounded-full border border-border-strong px-6 py-3 text-sm font-medium text-ink transition-colors hover:border-ink-muted"
@@ -82,7 +90,22 @@ export default function Hero() {
           </div>
         </div>
 
-        <TerminalPanel />
+        <div>
+          <TerminalPanel />
+          <div className="mt-4 grid grid-cols-2 gap-2.5">
+            {capabilities.map((c) => (
+              <div
+                key={c.label}
+                className="flex items-center gap-2.5 rounded-lg border border-dashed border-lime/35 bg-panel/60 px-3 py-2.5 backdrop-blur-sm"
+              >
+                <c.icon size={16} className="shrink-0 text-lime" />
+                <span className="text-[11px] font-medium leading-tight text-ink">
+                  {c.label}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

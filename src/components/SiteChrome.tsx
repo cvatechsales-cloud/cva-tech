@@ -1,5 +1,6 @@
 import Navbar from "./Navbar";
 import Footer from "./Footer";
+import ContactModal from "./ContactModal";
 
 export default function SiteChrome({
   children,
@@ -11,6 +12,7 @@ export default function SiteChrome({
       <Navbar />
       <main>{children}</main>
       <Footer />
+      <ContactModal />
     </>
   );
 }

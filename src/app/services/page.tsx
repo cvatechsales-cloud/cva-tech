@@ -1,7 +1,6 @@
 import SiteChrome from "@/components/SiteChrome";
 import SectionLabel from "@/components/SectionLabel";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import ContactCTAButton from "@/components/ContactCTAButton";
 
 export const metadata = {
   title: "Services — CVA Technologies",
@@ -103,13 +102,10 @@ export default function ServicesPage() {
             Not sure which category fits? That&apos;s normal — most problems
             don&apos;t arrive pre-sorted.
           </p>
-          <Link
-            href="/#contact"
-            className="group mt-5 inline-flex items-center gap-2 rounded-full bg-lime px-6 py-3 text-sm font-medium text-void transition-transform hover:scale-[1.03]"
-          >
-            Tell Us What You Need
-            <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />
-          </Link>
+          <ContactCTAButton
+            label="Tell Us What You Need"
+            className="mt-5 group inline-flex items-center gap-2 rounded-full bg-lime px-6 py-3 text-sm font-medium text-void transition-transform hover:scale-[1.03]"
+          />
         </div>
       </section>
     </SiteChrome>
