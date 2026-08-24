@@ -9,7 +9,7 @@ const items = [
   },
   {
     title: "Talent Network",
-    body: "We work with talented students, graduates and technology specialists from universities and technology communities.",
+    body: "Talented students, graduates and specialists, paired with senior engineers who own the architecture and sign off on every delivery.",
     icon: Users,
   },
   {
