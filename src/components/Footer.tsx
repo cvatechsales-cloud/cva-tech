@@ -30,9 +30,7 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-[1.3fr_repeat(4,1fr)]">
           <div>
             <div className="flex items-center gap-2.5">
-              <span className="flex h-8 w-8 items-center justify-center rounded-md border border-border-strong bg-panel font-mono text-sm font-medium text-lime">
-                cv
-              </span>
+              <img src="/logo-mark.svg" alt="" className="h-8 w-8" />
               <span className="font-display text-[15px] font-semibold text-ink">
                 CVA Technologies
               </span>

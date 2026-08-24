@@ -18,9 +18,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-border/80 bg-void/85 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         <a href="#" className="flex items-center gap-2.5">
-          <span className="flex h-8 w-8 items-center justify-center rounded-md border border-border-strong bg-panel font-mono text-sm font-medium text-lime">
-            cv
-          </span>
+          <img src="/logo-mark.svg" alt="" className="h-8 w-8" />
           <span className="font-display text-[15px] font-semibold tracking-tight text-ink">
             CVA Technologies
           </span>
