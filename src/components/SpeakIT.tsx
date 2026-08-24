@@ -2,7 +2,7 @@ import { conversations } from "@/lib/site";
 
 export default function SpeakIT() {
   return (
-    <section className="bg-panel/40 px-6 py-24">
+    <section className="bg-panel/40 px-6 py-16">
       <div className="mx-auto max-w-4xl text-center">
         <h2 className="font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
           You Don&apos;t Need To Speak IT.

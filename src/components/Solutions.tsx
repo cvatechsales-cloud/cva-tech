@@ -28,7 +28,7 @@ const icons = {
 
 export default function Solutions() {
   return (
-    <section id="solutions" className="px-6 py-24">
+    <section id="solutions" className="px-6 py-16">
       <div className="mx-auto max-w-7xl">
         <div className="text-center">
           <SectionLabel tag="SOLUTIONS" center>Five ways in</SectionLabel>

@@ -5,7 +5,7 @@ import { openContactModal } from "./ContactModal";
 
 export default function FinalCTA() {
   return (
-    <section className="px-6 py-28 text-center">
+    <section className="px-6 py-20 text-center">
       <div className="mx-auto max-w-2xl">
         <h2 className="font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl">
           Got a problem?

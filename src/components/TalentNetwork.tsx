@@ -46,7 +46,7 @@ export default function TalentNetwork() {
       id="talent-network"
       className="bg-panel/40"
     >
-      <div className="mx-auto grid max-w-7xl gap-10 px-6 py-24 lg:grid-cols-2 lg:items-center">
+      <div className="mx-auto grid max-w-7xl gap-10 px-6 py-16 lg:grid-cols-2 lg:items-center">
         <div>
           <span className="font-mono text-[11px] tracking-widest text-lime">
             THE CVA TALENT NETWORK

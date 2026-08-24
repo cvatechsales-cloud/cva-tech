@@ -31,7 +31,7 @@ const items = [
 
 export default function WhyDifferent() {
   return (
-    <section id="about" className="px-6 py-24">
+    <section id="about" className="px-6 py-16">
       <div className="mx-auto max-w-7xl">
         <div className="text-center">
           <SectionLabel tag="WHY CVA" center>Enterprise thinking, SME pricing</SectionLabel>

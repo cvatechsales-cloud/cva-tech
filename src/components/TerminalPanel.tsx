@@ -30,7 +30,7 @@ export default function TerminalPanel() {
           problem-solver.log
         </span>
       </div>
-      <div className="min-h-[280px] p-5 font-mono text-[13px] leading-relaxed">
+      <div className="min-h-[190px] p-5 font-mono text-[13px] leading-relaxed">
         {feed.slice(0, visible).map((line, i) => (
           <div
             key={i}

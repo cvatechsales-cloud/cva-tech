@@ -24,7 +24,7 @@ const scenarios = [
 
 export default function Possibilities() {
   return (
-    <section className="px-6 py-24">
+    <section className="px-6 py-16">
       <div className="mx-auto max-w-7xl">
         <div className="text-center">
           <SectionLabel tag="POSSIBILITIES" center>Not case studies — starting points</SectionLabel>

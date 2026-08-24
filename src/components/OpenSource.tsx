@@ -8,7 +8,7 @@ const approaches = ["OPEN SOURCE", "COMMERCIAL", "CLOUD", "CUSTOM"];
 
 export default function OpenSource() {
   return (
-    <section id="open-source" className="px-6 py-24">
+    <section id="open-source" className="px-6 py-16">
       <div className="mx-auto max-w-7xl">
         <SectionLabel tag="APPROACH">No licence-fee bias</SectionLabel>
         <h2 className="max-w-xl font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">

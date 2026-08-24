@@ -18,7 +18,7 @@ export default function Hero() {
     <section className="relative overflow-hidden bg-grid">
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_0%,rgba(198,255,61,0.08),transparent)]" />
 
-      <div className="relative mx-auto grid max-w-7xl gap-12 px-6 pb-20 pt-16 md:pt-24 lg:grid-cols-[0.85fr_1.15fr] lg:gap-8">
+      <div className="relative mx-auto grid max-w-7xl gap-12 px-6 pb-12 pt-10 md:pt-16 lg:grid-cols-[0.85fr_1.15fr] lg:gap-8">
         <div>
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-border-strong bg-panel px-3 py-1 font-mono text-xs text-ink-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-lime" />

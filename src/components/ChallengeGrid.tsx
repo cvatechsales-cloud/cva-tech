@@ -7,7 +7,7 @@ import { openContactModal } from "./ContactModal";
 
 export default function ChallengeGrid() {
   return (
-    <section className="bg-panel/40 px-6 py-24">
+    <section className="bg-panel/40 px-6 py-16">
       <div className="mx-auto max-w-7xl">
         <div className="text-center">
           <SectionLabel tag="START HERE" center>Diagnose, don&apos;t decide</SectionLabel>
